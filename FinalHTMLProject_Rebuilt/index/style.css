@@ -1,0 +1,114 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  /* padding: 20px; */
+  background-color: #f4f4f4;
+  color: #333;
+}
+.container {
+  max-width: 960px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+ .header {
+  display: flex;
+  background-color: rgb(30, 15, 108);
+  padding-right: 10px;
+  color: #f4f4f4;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+header li, a{
+  display: inline;
+  padding-left: 30px;
+  text-decoration: none;
+  color: rgb(179, 178, 178);
+  font-size: 25px;
+} 
+header li, a:hover{
+  transform: scale(1.05);
+  color: rgb(0, 0, 0);
+}
+.cours{
+  flex: 1;
+  padding-top: 18px ;
+}
+section{
+  border: 2px solid rgb(0, 0, 0);
+  margin: 5px 10px;
+  padding-right: 20px;
+  border-radius: 5px;
+
+}
+/* .creat_data h2{
+  width: 200px;
+  border: 2px solid green;
+} */
+
+.creat_date{
+  display: flex;
+  gap: 20px;
+  
+}
+/* form{
+  text-align: right;
+} */
+.a{
+  flex: 1;
+  padding: 20px;
+  border-radius: 8px;
+  
+  font-weight: bold;
+  text-decoration: none;
+}
+
+input{
+  border-radius: 4px;
+}
+
+textarea{
+    border-radius: 4px;
+
+}
+
+input:focus{
+  background-color: whitesmoke;
+}
+
+button{
+  background-color: green;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 0 25px;
+  margin-right: 20px;
+  margin-bottom: 10px;
+  
+
+
+}
+
+button:hover{
+  background-color: rgba(0, 128, 0, 0.788);
+}
+
+
+
+
+
+
+
+
+
+
+footer{
+  background-color: rgb(51, 50, 50);
+  text-align: center;
+  color: whitesmoke;
+  height: 90px;
+  padding-top: 20px;
+}
+ 
